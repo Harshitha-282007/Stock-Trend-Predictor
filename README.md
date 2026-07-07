@@ -345,15 +345,12 @@ currently pinned in `requirements.txt`.
 
 ## Future Improvements
 
-- Add `optuna` and `scipy` to `requirements.txt` if the tuning notebook and diagnostic
-  script are intended to be run out of the box.
-- Add automated tests for the feature engineering and evaluation functions.
-- Extend `run_pipeline()` to accept command-line arguments (symbol, period, threshold)
-  instead of relying solely on `config.py` defaults.
-- Support multi-symbol or portfolio-level evaluation, rather than one ticker at a time.
-- Track experiment history (metrics per run) rather than overwriting artifacts for the
-  same symbol/period.
+Possible extensions to this project include:
 
-## License
+- Train on multiple stocks instead of a single ticker.
+- Incorporate news sentiment, macroeconomic, and fundamental data.
+- Experiment with alternative models such as LightGBM, CatBoost, or LSTMs.
+- Evaluate using rolling backtests and trading-specific metrics.
+- Deploy the model as a REST API or automate daily predictions.
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+The modular pipeline makes these enhancements straightforward to integrate.
