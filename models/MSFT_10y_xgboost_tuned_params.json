@@ -1,0 +1,96 @@
+{
+  "params": {
+    "max_depth": 4,
+    "learning_rate": 0.27061586619399197,
+    "n_estimators": 295,
+    "min_child_weight": 15,
+    "gamma": 4.413557609706871,
+    "subsample": 0.6229506846457977,
+    "colsample_bytree": 0.4119914424892265,
+    "reg_alpha": 0.0068989745679929665,
+    "reg_lambda": 2.057089334013321
+  },
+  "chosen_stage": "stage2",
+  "selection_method": "hybrid_auc_conservative_shortlist",
+  "hybrid_auc_weight": 0.6,
+  "hybrid_conservative_weight": 0.4,
+  "min_cv_auc_floor": 0.5,
+  "stage1_best_hybrid_score": 0.5148361959061264,
+  "stage2_best_hybrid_score": 0.518999716017812,
+  "shortlist_comparison": {
+    "stage2 #12": {
+      "roc_auc": 0.492,
+      "precision_at_0.5": 0.5413,
+      "recall_at_0.5": 0.5756,
+      "f1_at_0.5": 0.5579,
+      "conservative_score": 0.4755,
+      "cv_hybrid_score": 0.519
+    },
+    "stage2 #36": {
+      "roc_auc": 0.4949,
+      "precision_at_0.5": 0.547,
+      "recall_at_0.5": 0.4829,
+      "f1_at_0.5": 0.513,
+      "conservative_score": 0.478,
+      "cv_hybrid_score": 0.5176
+    },
+    "stage1 #61": {
+      "roc_auc": 0.4939,
+      "precision_at_0.5": 0.5294,
+      "recall_at_0.5": 0.3951,
+      "f1_at_0.5": 0.4525,
+      "conservative_score": 0.472,
+      "cv_hybrid_score": 0.5148
+    },
+    "stage1 #91": {
+      "roc_auc": 0.4927,
+      "precision_at_0.5": 0.5281,
+      "recall_at_0.5": 0.4585,
+      "f1_at_0.5": 0.4909,
+      "conservative_score": 0.4549,
+      "cv_hybrid_score": 0.5146
+    },
+    "stage2 #42": {
+      "roc_auc": 0.5195,
+      "precision_at_0.5": 0.5328,
+      "recall_at_0.5": 0.3561,
+      "f1_at_0.5": 0.4269,
+      "conservative_score": 0.4495,
+      "cv_hybrid_score": 0.5144
+    }
+  },
+  "stage1_n_trials": 100,
+  "stage2_n_trials": 50,
+  "stage1_pruned_trials": 4,
+  "stage2_pruned_trials": 3,
+  "min_recall_constraint": 0.15,
+  "confidence_level": 0.95,
+  "threshold_grid": [
+    0.5,
+    0.51,
+    0.52,
+    0.53,
+    0.54,
+    0.55,
+    0.56,
+    0.57,
+    0.58,
+    0.59,
+    0.6,
+    0.61,
+    0.62,
+    0.63,
+    0.64,
+    0.65,
+    0.66,
+    0.67,
+    0.68,
+    0.69,
+    0.7,
+    0.71,
+    0.72
+  ],
+  "recommended_threshold": 0.51,
+  "n_cv_splits": 5,
+  "cv_gap": 1
+}
